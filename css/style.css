@@ -1,0 +1,74 @@
+/* Global */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #030055;
+  color: #333;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #0000a2;
+}
+body.dark-mode .premium-navbar {
+  background: rgba(0,0,0,0.8);
+}
+body.dark-mode .btn-gradient {
+  opacity: 0.9;
+}
+
+/* Navbar */
+.premium-navbar {
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(6px);
+  transition: background 0.4s;
+}
+.premium-navbar.scrolled { background: #000; }
+
+/* Hero */
+.hero {
+  background: url("../images/hero-bg.jpg") center/cover no-repeat;
+  height: 100vh;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.55);
+}
+.hero .container { position: relative; z-index: 2; }
+
+/* Buttons */
+.btn-gradient {
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  border: none; color: #ffffff; font-weight: 600;
+  border-radius: 30px; padding: 10px 25px;
+  transition: all 0.3s ease;
+}
+.btn-gradient:hover { opacity: 0.9; transform: scale(1.05); }
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Newsletter */
+.newsletter input {
+  border-radius: 30px;
+  padding: 10px 15px;
+}
+.newsletter .btn-gradient { width: 100%; }
